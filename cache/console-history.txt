@@ -1,0 +1,12 @@
+npm install
+cd backend
+accounts[0].address;
+  accounts[0].address
+  const contractAddress = await testToken.getAddress();
+await testToken.waitForDeployment();
+ const testToken = await TestToken.deploy();
+ const TestToken = await hre.ethers.getContractFactory("TestToken");
+const contractAddress = await testToken.getAddress();
+await testToken.waitForDeployment();
+ const testToken = await TestToken.deploy();
+const TestToken = await hre.ethers.getContractFactory("TestToken");
